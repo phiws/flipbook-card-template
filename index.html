@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+
+    <title>Little Share.</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Karla:wght@300;400;500;600&family=Caveat:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="scene">
+      <div class="book-container" id="book">
+        <!-- =========================================
+                  PAGE 6
+              ========================================== -->
+        <section class="page" id="page6" data-page="6" style="z-index: 1">
+          <div class="page-face front">
+            <div class="paper-decoration"></div>
+
+            <span class="page-number">06</span>
+
+            <h1>Still reading?</h1>
+
+            <p>Flip to the back if you want to leave a short reply.</p>
+
+            <button class="btn btn-next" type="button" onclick="nextPage(6)">
+              <span>➜</span>
+            </button>
+          </div>
+
+          <div class="page-face back">
+            <div class="paper-decoration"></div>
+
+            <span class="page-number">06</span>
+
+            <h2 class="center-text">Leave a Message</h2>
+
+            <p class="small-note center-text">Your note will be sent privately</p>
+
+            <form id="reply-form">
+              <input
+                type="email"
+                id="reply-email"
+                name="email"
+                maxlength="120"
+                placeholder="Your email address"
+                required
+              />
+
+              <textarea
+                id="reply-text"
+                name="message"
+                maxlength="2000"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+
+              <div class="form-footer">
+                <button class="btn btn-submit" type="submit">Send</button>
+
+                <button
+                  class="btn btn-prev"
+                  type="button"
+                  onclick="prevPage(6)"
+                >
+                  ← back to page
+                </button>
+              </div>
+            </form>
+
+            <p id="status-msg" class="status-msg" aria-live="polite"></p>
+          </div>
+        </section>
+
+        <!-- =========================================
+                  PAGE 5
+              ========================================== -->
+        <section class="page" id="page5" data-page="5" style="z-index: 2">
+          <div class="page-face front">
+            <div class="paper-decoration"></div>
+
+            <span class="page-number">05</span>
+
+            <h1>Best Wishes</h1>
+
+            <p>Keep moving forward and enjoy every step of your journey.</p>
+
+            <button class="btn btn-next" type="button" onclick="nextPage(5)">
+              <span>➜</span>
+            </button>
+          </div>
+
+          <div class="page-face back">
+            <div class="paper-decoration"></div>
+
+            <span class="page-number">05</span>
+            <h1>Once again, happy birthday</h1>
+
+            <p>May this new chapter bring plenty of good things your way.</p>
+
+            <button class="btn btn-prev" type="button" onclick="prevPage(5)">
+              ←
+            </button>
+          </div>
+        </section>
+
+        <!-- =========================================
+                  PAGE 4
+              ========================================== -->
+        <section class="page" id="page4" data-page="4" style="z-index: 3">
+          <div class="page-face front">
+            <div class="paper-decoration"></div>
+
+            <span class="page-number">04</span>
+
+            <h1>
+              It was great catching up with you. Hope everything goes smoothly
+              from here on out.
+            </h1>
+
+            <p>Looking back, those moments were genuinely fun.</p>
+            <p>That is all I wanted to share.</p>
+
+            <button class="btn btn-next" type="button" onclick="nextPage(4)">
+              <span>➜</span>
+            </button>
+          </div>
+
+          <div class="page-face back">
+            <div class="paper-decoration"></div>
+
+            <span class="page-number">04</span>
+
+            <h1>Glad to have known you.</h1>
+
+            <p>Have a great day ahead.</p>
+
+            <button class="btn btn-prev" type="button" onclick="prevPage(4)">
+              ←
+            </button>
+          </div>
+        </section>
+
+        <!-- =========================================
+                  PAGE 3
+              ========================================== -->
+        <section class="page" id="page3" data-page="3" style="z-index: 4">
+          <div class="page-face front">
+            <div class="paper-decoration"></div>
+
+            <span class="page-number">03</span>
+
+            <h1>Wishing you growth and happiness.</h1>
+
+            <div class="photo-row">
+              <div class="photo-frame">
+                <div class="tape"></div>
+                <img
+                  src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=600&q=80"
+                  alt="Photo placeholder 1"
+                />
+              </div>
+
+              <div class="photo-frame-second">
+                <div class="tape"></div>
+                <img
+                  src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=600&q=80"
+                  alt="Photo placeholder 2"
+                />
+              </div>
+            </div>
+
+            <p>
+              No matter what path you choose, I hope you always find people who
+              truly appreciate and support you.
+            </p>
+            <p>
+              May you always be surrounded by kindness and genuine happiness.
+            </p>
+
+            <button class="btn btn-next" type="button" onclick="nextPage(3)">
+              <span>➜</span>
+            </button>
+          </div>
+
+          <div class="page-face back">
+            <div class="paper-decoration"></div>
+
+            <span class="page-number">03</span>
+
+            <h1>A Quick Note</h1>
+
+            <p>
+              Thank you for all the memories and good times we shared. Wishing
+              you nothing but the very best in everything you do.
+            </p>
+
+            <button class="btn btn-prev" type="button" onclick="prevPage(3)">
+              ←
+            </button>
+          </div>
+        </section>
+
+        <!-- =========================================
+                  PAGE 2
+              ========================================== -->
+        <section class="page" id="page2" data-page="2" style="z-index: 5">
+          <div class="page-face front">
+            <div class="paper-decoration"></div>
+
+            <span class="page-number">02</span>
+
+            <h1>Happy Birthday</h1>
+
+            <p id="typewriter-text" class="typewriter"></p>
+
+            <button class="btn btn-next" type="button" onclick="nextPage(2)">
+              <span>➜</span>
+            </button>
+          </div>
+
+          <div class="page-face back">
+            <div class="paper-decoration"></div>
+
+            <span class="page-number">02</span>
+
+            <h1>A Little Thought</h1>
+
+            <p>
+              Some dates are just hard to forget. Wishing you nothing but calm
+              days, good energy, and plenty of reasons to smile this year.
+            </p>
+
+            <button class="btn btn-prev" type="button" onclick="prevPage(2)">
+              ←
+            </button>
+          </div>
+        </section>
+
+        <!-- =========================================
+                  PAGE 1 / COVER
+              ========================================== -->
+        <section class="page" id="page1" data-page="1" style="z-index: 6">
+          <div class="page-face front cover-page">
+            <div class="tape-top"></div>
+
+            <span class="cover-label"> A LITTLE BOOK </span>
+
+            <h1>
+              Little Book<br />
+              I Want to Share
+            </h1>
+
+            <div class="cover-line"></div>
+
+            <h2>From [Your Name]</h2>
+
+            <p class="subtitle">A small note made just for you</p>
+
+            <button
+              class="btn btn-next cover-button"
+              type="button"
+              onclick="nextPage(1)"
+            >
+              <span>➜</span>
+            </button>
+          </div>
+
+          <div class="page-face back">
+            <div class="paper-decoration"></div>
+
+            <span class="page-number">01</span>
+
+            <h1>Hello.</h1>
+
+            <p>
+              It has been a while, and I just wanted to drop a small note to wish
+              you a wonderful birthday.
+            </p>
+            <p>
+              It may only be a simple card, but I hope it brings a little warmth
+              to your day.
+            </p>
+
+            <button class="btn btn-prev" type="button" onclick="prevPage(1)">
+              ←
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- =========================================
+      MUSIC PLAYER — bottom left
+  ========================================== -->
+    <div class="music-player" id="music-player">
+      <button
+        class="music-btn"
+        id="music-btn"
+        type="button"
+        aria-label="Play music"
+        title="Play background music"
+      >
+        <svg
+          class="music-icon music-icon--play"
+          viewBox="0 0 24 24"
+          width="18"
+          height="18"
+        >
+          <path d="M8 5v14l11-7z" fill="currentColor" />
+        </svg>
+        <svg
+          class="music-icon music-icon--pause"
+          viewBox="0 0 24 24"
+          width="18"
+          height="18"
+        >
+          <path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor" />
+        </svg>
+      </button>
+
+      <div class="music-info" id="music-info">
+        <span class="music-title">Song Title</span>
+        <span class="music-artist">Artist Name</span>
+      </div>
+
+      <!-- preload="none" → MP3 will not download until user clicks play -->
+      <audio id="bg-music" src="music.mp3" preload="none" loop></audio>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
